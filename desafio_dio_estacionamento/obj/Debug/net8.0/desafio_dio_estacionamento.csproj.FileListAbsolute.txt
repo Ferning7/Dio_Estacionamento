@@ -1,0 +1,14 @@
+C:\Users\Aluno_Manha\source\repos\desafio_dio_estacionamento\desafio_dio_estacionamento\obj\Debug\net8.0\desafio_dio_estacionamento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno_Manha\source\repos\desafio_dio_estacionamento\desafio_dio_estacionamento\obj\Debug\net8.0\desafio_dio_estacionamento.AssemblyInfoInputs.cache
+C:\Users\Aluno_Manha\source\repos\desafio_dio_estacionamento\desafio_dio_estacionamento\obj\Debug\net8.0\desafio_dio_estacionamento.AssemblyInfo.cs
+C:\Users\Aluno_Manha\source\repos\desafio_dio_estacionamento\desafio_dio_estacionamento\obj\Debug\net8.0\desafio_dio_estacionamento.csproj.CoreCompileInputs.cache
+C:\Users\Aluno_Manha\source\repos\desafio_dio_estacionamento\desafio_dio_estacionamento\bin\Debug\net8.0\desafio_dio_estacionamento.exe
+C:\Users\Aluno_Manha\source\repos\desafio_dio_estacionamento\desafio_dio_estacionamento\bin\Debug\net8.0\desafio_dio_estacionamento.deps.json
+C:\Users\Aluno_Manha\source\repos\desafio_dio_estacionamento\desafio_dio_estacionamento\bin\Debug\net8.0\desafio_dio_estacionamento.runtimeconfig.json
+C:\Users\Aluno_Manha\source\repos\desafio_dio_estacionamento\desafio_dio_estacionamento\bin\Debug\net8.0\desafio_dio_estacionamento.dll
+C:\Users\Aluno_Manha\source\repos\desafio_dio_estacionamento\desafio_dio_estacionamento\bin\Debug\net8.0\desafio_dio_estacionamento.pdb
+C:\Users\Aluno_Manha\source\repos\desafio_dio_estacionamento\desafio_dio_estacionamento\obj\Debug\net8.0\desafio_dio_estacionamento.dll
+C:\Users\Aluno_Manha\source\repos\desafio_dio_estacionamento\desafio_dio_estacionamento\obj\Debug\net8.0\refint\desafio_dio_estacionamento.dll
+C:\Users\Aluno_Manha\source\repos\desafio_dio_estacionamento\desafio_dio_estacionamento\obj\Debug\net8.0\desafio_dio_estacionamento.pdb
+C:\Users\Aluno_Manha\source\repos\desafio_dio_estacionamento\desafio_dio_estacionamento\obj\Debug\net8.0\desafio_dio_estacionamento.genruntimeconfig.cache
+C:\Users\Aluno_Manha\source\repos\desafio_dio_estacionamento\desafio_dio_estacionamento\obj\Debug\net8.0\ref\desafio_dio_estacionamento.dll
